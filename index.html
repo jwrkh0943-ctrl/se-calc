@@ -219,7 +219,7 @@
 
   <section class="section" id="jamforelse">
     <h2>ISK eller aktie- och fondkonto?</h2>
-    <p class="sub">ISK lönar sig när avkastningen är högre än schablonintäkten — men bara om du annars realiserar vinsten.</p>
+    <p class="sub">ISK lönar sig när avkastningen är högre än brytpunkten — men bara om du annars realiserar vinsten.</p>
     <div class="two-col">
       <div class="card">
         <h3 id="afTitle">Vid 7 % avkastning</h3>
@@ -404,7 +404,7 @@
     $('afGain').textContent=kr(a.gain);
     $('afTax').textContent=kr(a.afTax);
     $('afIsk').textContent=kr(a.iskTax);
-    $('afAdv').textContent=(a.advantage>=0?kr(a.advantage)+' billigare':'−'+kr(Math.abs(a.advantage))+' dyrare');
+    $('afAdv').textContent=(a.advantage>=0?'+'+kr(a.advantage):'−'+kr(Math.abs(a.advantage)));
     $('afAdv').className='v '+(a.advantage>=0?'pos':'neg');
     $('afNote').textContent='Brytpunkt: '+a.breakEvenReturn.toLocaleString('sv-SE',{minimumFractionDigits:2,maximumFractionDigits:2})+' % avkastning vid just ditt kapitalunderlag. Under det är det vanliga kontot billigare om vinsten realiseras varje år.';
 
