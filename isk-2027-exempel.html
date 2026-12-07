@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Fyra portföljer och en insättning: ISK-skatten 2026 och 2027 räknad</title>
+<meta name="description" content="300 000, 500 000, 1 miljon och 3 miljoner kronor i kapitalunderlag — schablonintäkt, skatt och skillnaden mellan åren. Plus hur 100 000 kronor insatta i januari respektive december slår på underlaget.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c4f8c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c4f8c'/%3E%3Ctext x='32' y='43' font-size='24' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3ESE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body class="theme-se">
+
+<a class="skip" href="./#calc">Gå till kalkylatorn</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">SE</span><span>ISK-kollen<small>Schablonskatt · 2026 &amp; 2027</small></span></a>
+    <nav class="nav" aria-label="Huvudmeny">
+      <a href="./#calc" aria-current="page">Kalkylator</a>
+      <a href="./#sa-raknas" class="opt">Så räknas det</a>
+      <a href="./#jamforelse" class="opt">ISK vs AF</a>
+      <a href="./#faq">Frågor</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Sverige · Räkneexempel · 7 december 2026</span>
+  <h1>Fyra portföljer och en insättning</h1>
+  <p class="lede">Samma formel, fyra olika underlag. Alla tal kommer från kalkylatorns motor: grundnivå 300 000 kronor, schablonintäkt 3,55 procent för 2026 och 3,88 procent för 2027, skatt 30 procent på intäkten.</p>
+  <nav class="g-nav" aria-label="Sidans delar">
+    <a href="./">Kalkylator</a>
+    <a href="./isk-2027-guide.html">Guide</a>
+    <a href="./isk-2027-exempel.html" aria-current="page">Räkneexempel</a>
+    <a href="./isk-2027-fragor.html">Frågor</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Portfölj 1 — precis på grundnivån: 300 000 kr</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> 300 000 − 300 000 = <b>0 kr</b>.</li>
+    <li><b>Schablonintäkt.</b> 0 kr.</li>
+    <li><b>Skatt.</b> <b>0 kr</b>, både 2026 och 2027.</li>
+  </ol>
+  <p>Det är hela poängen med grundnivån: en portfölj på 300 000 kronor kostar ingenting i ISK-skatt, även om den stiger kraftigt under året. Men grundnivån gäller per person och omfattar ISK, kapitalförsäkring och PEPP tillsammans — har du 200 000 på ISK och 200 000 i en kapitalförsäkring är det 100 000 kronor över gränsen som beskattas.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Portfölj 2 — 500 000 kr: skillnaden mellan åren syns</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> 500 000 − 300 000 = <b>200 000 kr</b>.</li>
+    <li><b>2026.</b> 200 000 × 3,55 % = 7 100 kr i schablonintäkt; skatt 7 100 × 30 % = <b>2 130 kr</b>.</li>
+    <li><b>2027.</b> 200 000 × 3,88 % = 7 760 kr; skatt 7 760 × 30 % = <b>2 328 kr</b>.</li>
+    <li><b>Skillnad.</b> 198 kr mer, eller 16,50 kr i månaden.</li>
+  </ol>
+  <p>Höjningen från 1,065 till 1,164 procent låter liten i procent, men på ett underlag på 200 000 kronor är den 198 kronor. Det är ungefär priset för att statslåneräntan steg från 2,55 till 2,88 procent under året.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Portfölj 3 — 1 000 000 kr</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> <b>700 000 kr</b>.</li>
+    <li><b>2026.</b> 700 000 × 3,55 % = 24 850 kr; skatt <b>7 455 kr</b>.</li>
+    <li><b>2027.</b> 700 000 × 3,88 % = 27 160 kr; skatt <b>8 148 kr</b>.</li>
+    <li><b>Effektiv skatt på hela kapitalet 2027.</b> 8 148 ÷ 1 000 000 = <b>0,81 %</b>.</li>
+  </ol>
+  <p>Lägg märke till att den effektiva skatten på hela kapitalet är lägre än 1,164 procent, eftersom grundnivån tar bort skatt på de första 300 000 kronorna. Ju större kapital, desto närmare 1,164 procent kommer man — och först vid mycket stora belopp är grundnivån försumbar.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Portfölj 4 — 3 000 000 kr</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> <b>2 700 000 kr</b>.</li>
+    <li><b>2027.</b> 2 700 000 × 3,88 % = 104 760 kr; skatt <b>31 428 kr</b>.</li>
+    <li><b>Per månad.</b> 2 619 kr, oavsett om portföljen steg eller föll under året.</li>
+  </ol>
+  <p>Här blir ISK:s konstruktion tydlig: skatten är densamma i ett år då portföljen faller 20 procent. På ett aktie- och fondkonto hade ett förlustår kostat noll i skatt, och förlusten hade kunnat kvittas. Det är priset för att slippa deklarera varje affär och för att slippa skatta bort vinsten vid försäljning.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Insättningen: 100 000 kr i januari eller december</h2>
+  <p>Anta ett underlag på 500 000 kronor och att du sätter in ytterligare 100 000 kronor under året.</p>
+  <ol class="g-step">
+    <li><b>Insättning i Q1.</b> Beloppet räknas in fullt i underlaget — 100 000 kronor mer.</li>
+    <li><b>Insättning i Q2.</b> Räknas till tre fjärdedelar: 75 000 kronor.</li>
+    <li><b>Insättning i Q3.</b> Hälften: 50 000 kronor.</li>
+    <li><b>Insättning i Q4.</b> En fjärdedel: 25 000 kronor.</li>
+    <li><b>Skillnad Q1 mot Q4.</b> 75 000 kronor mer i underlag, vilket vid 1,164 procent blir <b>873 kronor mer i skatt</b>.</li>
+  </ol>
+  <p>Det betyder inte att man ska vänta med att investera. 873 kronor i skatt ska vägas mot vad pengarna kan avkasta under de månader de annars stått utanför marknaden — och mot att underlaget i praktiken också påverkas av hur värdet utvecklas. Poängen är att känna till mekaniken när man planerar en större insättning i slutet av året.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Jämförelsen med aktie- och fondkonto</h2>
+  <p>På ISK kostar 1 000 000 kronor i underlag 8 148 kronor i skatt 2027, oavsett avkastning. På ett aktie- och fondkonto kostar samma portfölj 30 procent av vinsten vid försäljning. Brytpunkten är där 30 procent av vinsten motsvarar 1,164 procent av kapitalet — en årlig värdestegring på cirka 3,9 procent.</p>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Avkastning på 1 000 000 kr</th><th class="r">Skatt ISK 2027</th><th class="r">Skatt AF (30 % vid försäljning)</th><th>Billigast</th></tr></thead>
+    <tbody>
+      <tr><td>+10 % (100 000 kr)</td><td class="r">8 148 kr</td><td class="r">30 000 kr</td><td>ISK</td></tr>
+      <tr><td>+4 % (40 000 kr)</td><td class="r">8 148 kr</td><td class="r">12 000 kr</td><td>ISK</td></tr>
+      <tr><td>+2 % (20 000 kr)</td><td class="r">8 148 kr</td><td class="r">6 000 kr</td><td>AF</td></tr>
+      <tr><td>−10 % (−100 000 kr)</td><td class="r">8 148 kr</td><td class="r">0 kr (förlust kvittas)</td><td>AF</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Förenklad jämförelse: ingen hänsyn till uppskov, utdelningar eller att AF-skatten bara betalas när man säljer. Grundnivån är inte medräknad i tabellen, som avser hela kapitalet över gränsen.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Vad exemplen säger sammanlagt</h2>
+  <p>Grundnivån gör ISK-skatt till ett problem för dem med stora belopp, inte för dem med ett normalt sparande. Vid 500 000 kronor handlar 2027 om 2 328 kronor — ungefär vad en fond med 0,23 procents årlig avgift kostar på en miljon kronor. Vid 3 miljoner handlar det om 31 428 kronor, och då är valet mellan ISK och aktie- och fondkonto en riktig fråga.</p>
+  <p>Räkna ditt eget underlag i <a href="./">kalkylatorn</a>, och läs i <a href="./isk-2027-guide.html">guiden</a> hur underlaget byggs och vad som gäller för kapitalförsäkring.</p>
+</section>
+</div>
+</main>
+
+
+
+<section class="section rc-method" id="rc-method">
+  <h2>Så räknas skatten – och vad som inte ingår</h2>
+  <p><b>Schablonintäkt = kapitalunderlag × räntesats</b> och <b>skatt = 30 % × schablonintäkten</b>, där fribeloppet (300 000 kr) dras av innan skatten beräknas. Kapitalunderlaget byggs av värdet vid kvartalsskiftena plus insättningar under året.</p><ul><li>Räntesatsen är den som anges ovan (1,065 % för 2026 och 1,164 % för 2027); statslåneräntan fastställs i november året innan och kan ändras.</li><li>Insättningar i januari och december räknas olika länge, därför skiljer sig kostnaden för samma belopp beroende på när du sätter in det.</li><li>Schablonintäkten beskattas i inkomstslaget kapital; kvittning mot ränteutgifter och förluster påverkar din slutliga skatt och ingår inte här.</li><li>Siffrorna är en uppskattning inför deklarationen, inte ett besked från Skatteverket.</li></ul>
+</section>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand"><span class="brand-mark">SE</span> ISK-kollen</div>
+        <p>En gratis kalkylator för schablonskatten på ISK, kapitalförsäkring och PEPP. Allt räknas i din webbläsare.</p>
+        <p><a href="privacy.html">Integritet och cookies</a></p>
+      </div>
+      <div class="foot">
+        <h4>På sidan</h4>
+        <ul>
+          <li><a href="#calc">Kalkylator</a></li>
+          <li><a href="#sa-raknas">Så räknas skatten</a></li>
+          <li><a href="#jamforelse">ISK vs aktie- och fondkonto</a></li>
+          <li><a href="#faq">Vanliga frågor</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Fler verktyg</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">Alla gratis kalkylatorer</a></li>
+          <li><a href="https://rulecalc.io/se-calc/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 ISK-kollen. Oberoende verktyg utan koppling till Riksgälden eller Skatteverket. Skattesatser och belopp kan ändras.</div>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Om webbplatsen" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">Om</a> &middot; <a href="https://rulecalc.io/en/terms.html">Villkor</a> &middot; <a href="https://rulecalc.io/en/contact.html">Kontakt</a></nav>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Kit och utskrivbara pysselböcker</a><span style="opacity:.7"> · Gumroad</span></p>
+</footer>
+</body>
+</html>
