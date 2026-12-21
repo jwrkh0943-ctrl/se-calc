@@ -54,6 +54,22 @@
 .g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
 </style>
 <script async src="https://rulecalc.io/ga4.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Räknas kapitalförsäkring och PEPP in i grundnivån på 300 000 kr?","acceptedAnswer":{"@type":"Answer","text":"Ja. Grundnivån gäller det sammanlagda sparandet på investeringssparkonto, kapitalförsäkring och PEPP-produkt, per person. Avdraget görs i första hand mot ISK och därefter mot kapitalförsäkring. Har du 200 000 kronor på ISK och 200 000 i en kapitalförsäkring är det 100 000 kronor över gränsen som beskattas."}},
+    {"@type":"Question","name":"Kan jag kvitta schablonintäkten mot ränteutgifter?","acceptedAnswer":{"@type":"Answer","text":"Ja. Schablonintäkten tas upp som en intäkt i inkomstslaget kapital, precis som en ränteinkomst, och kan kvittas mot avdragsgilla ränteutgifter i samma deklaration. Räcker det inte kan du kvitta mot 70 procent av en kapitalförlust på aktier eller andra värdepapper. Kvittningen sker automatiskt i deklarationen."}},
+    {"@type":"Question","name":"Vad händer om jag flyttar värdepapper mellan två egna ISK?","acceptedAnswer":{"@type":"Answer","text":"En överföring från ett annat eget investeringssparkonto räknas inte som insättning och påverkar därför inte kapitalunderlaget. Flyttar du däremot in värdepapper från en depå eller från någon annans ISK räknas värdet som insättning. Det är en skillnad som är värd att känna till vid en bankswitch."}},
+    {"@type":"Question","name":"Beskattas kontanter på ISK separat?","acceptedAnswer":{"@type":"Answer","text":"Ränta på kontanta medel beskattas om räntesatsen någon gång under året överstiger det högsta av statslåneräntan plus en procentenhet eller 1,25 procent — för 2027 alltså 3,88 procent. Under den nivån beskattas kontanträntan inte utöver schablonskatten. Själva kontantbehållningen ingår ändå i kapitalunderlaget som en tillgång."}},
+    {"@type":"Question","name":"Måste jag deklarera vinster och förluster på ISK?","acceptedAnswer":{"@type":"Answer","text":"Nej. Du deklarerar inte enskilda affärer, och du kan inte dra av förluster, courtage eller fondavgifter. Banken lämnar kontrolluppgift med schablonintäkten, som är förifylld i deklarationen. Det är den stora skillnaden mot ett aktie- och fondkonto, där varje försäljning ska redovisas."}},
+    {"@type":"Question","name":"Varför blir skatten högre 2027 än 2026?","acceptedAnswer":{"@type":"Answer","text":"Därför att statslåneräntan den 30 november steg från 2,55 procent (2025) till 2,88 procent (2026). Schablonintäkten är räntan plus en procentenhet, så den går från 3,55 till 3,88 procent, och skatten från 1,065 till 1,164 procent av underlaget över grundnivån. Räntan fastställs en gång om året och gäller hela inkomståret."}},
+    {"@type":"Question","name":"Gäller grundnivån även om jag inte behöver deklarera?","acceptedAnswer":{"@type":"Answer","text":"Ja. Avdraget finns med automatiskt och syns på beskedet om slutlig skatt även om du inte lämnar deklaration, till exempel om du bara har ränteinkomster som Skatteverket fått kontrolluppgift på. Du behöver inte begära avdraget."}},
+    {"@type":"Question","name":"Är ISK alltid bättre än aktie- och fondkonto?","acceptedAnswer":{"@type":"Answer","text":"Nej. ISK är billigare när avkastningen är hög och dyrare när den är låg eller negativ, eftersom skatten tas ut varje år oavsett utfall. Brytpunkten vid 2027 års nivå ligger på en årlig värdestegring runt 3,9 procent före skatt. Under den nivån kan ett aktie- och fondkonto vara billigare, förutsatt att du inte realiserar vinsten — men då tillkommer deklarationsarbete och uppskovseffekt."}}
+  ]
+}
+</script>
 </head>
 <body class="theme-se">
 
@@ -81,8 +97,6 @@
   <nav class="g-nav" aria-label="Sidans delar">
     <a href="./">Kalkylator</a>
     <a href="./isk-2027-guide.html" aria-current="page">Guide</a>
-    <a href="./isk-2027-exempel.html">Räkneexempel</a>
-    <a href="./isk-2027-fragor.html">Frågor</a>
   </nav>
 </section>
 
@@ -133,7 +147,7 @@
 
 <section class="g-sec g-prose" id="rakna">
   <h2>Räkna på ditt eget underlag</h2>
-  <p>Kalkylatorn på <a href="./">startsidan</a> tar kapital, räknar ut schablonintäkt och skatt för 2026 och 2027, visar vad de första 300 000 kronorna är värda och jämför med ett aktie- och fondkonto. <a href="./isk-2027-exempel.html">Räkneexemplen</a> visar fyra portföljer och hur en insättning i januari respektive december slår, och <a href="./isk-2027-fragor.html">frågorna</a> tar kapitalförsäkring, PEPP och kvittning.</p>
+  <p>Kalkylatorn på <a href="./">startsidan</a> tar kapital, räknar ut schablonintäkt och skatt för 2026 och 2027, visar vad de första 300 000 kronorna är värda och jämför med ett aktie- och fondkonto.visar fyra portföljer och hur en insättning i januari respektive december slår, ochtar kapitalförsäkring, PEPP och kvittning.</p>
 </section>
 
 <section class="g-sec g-prose" id="byta">
@@ -141,6 +155,121 @@
   <p>Ett byte av investeringsföretag påverkar inte skatten i sig, men det påverkar underlaget om sparandet flyttas på fel sätt. En värdepappersflytt mellan två egna ISK räknas inte som insättning och lämnar underlaget orört; samma sparande som först säljs och sedan sätts in kontant räknas däremot som insättning i det nya kontot. Skillnaden kan bli några hundralappar i skatt på ett stort belopp.</p>
   <p>Vid flytt mitt i året är det också värt att veta att kapitalunderlaget byggs av värdet vid fyra fasta datum. Ett konto som töms i november och fylls i december har fortfarande haft värdet kvar vid ingången av oktober, medan kontantinsättningen i december bara räknas till en fjärdedel. Skatten blir därför lägre än om flytten gjorts i januari.</p>
   <p>Grundnivån på 300 000 kronor gäller per person och per sammanlagt sparande, inte per konto. Har du tre ISK-konton med 150 000 kronor var blir 150 000 kronor beskattat, oavsett hur många konton du har.</p>
+</section>
+
+
+<!-- Stage2 merge: se-calc/isk-2027-exempel.html -->
+<div id="examples">
+<section class="g-sec g-prose">
+  <h2>Portfölj 1 — precis på grundnivån: 300 000 kr</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> 300 000 − 300 000 = <b>0 kr</b>.</li>
+    <li><b>Schablonintäkt.</b> 0 kr.</li>
+    <li><b>Skatt.</b> <b>0 kr</b>, både 2026 och 2027.</li>
+  </ol>
+  <p>Det är hela poängen med grundnivån: en portfölj på 300 000 kronor kostar ingenting i ISK-skatt, även om den stiger kraftigt under året. Men grundnivån gäller per person och omfattar ISK, kapitalförsäkring och PEPP tillsammans — har du 200 000 på ISK och 200 000 i en kapitalförsäkring är det 100 000 kronor över gränsen som beskattas.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Portfölj 2 — 500 000 kr: skillnaden mellan åren syns</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> 500 000 − 300 000 = <b>200 000 kr</b>.</li>
+    <li><b>2026.</b> 200 000 × 3,55 % = 7 100 kr i schablonintäkt; skatt 7 100 × 30 % = <b>2 130 kr</b>.</li>
+    <li><b>2027.</b> 200 000 × 3,88 % = 7 760 kr; skatt 7 760 × 30 % = <b>2 328 kr</b>.</li>
+    <li><b>Skillnad.</b> 198 kr mer, eller 16,50 kr i månaden.</li>
+  </ol>
+  <p>Höjningen från 1,065 till 1,164 procent låter liten i procent, men på ett underlag på 200 000 kronor är den 198 kronor. Det är ungefär priset för att statslåneräntan steg från 2,55 till 2,88 procent under året.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Portfölj 3 — 1 000 000 kr</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> <b>700 000 kr</b>.</li>
+    <li><b>2026.</b> 700 000 × 3,55 % = 24 850 kr; skatt <b>7 455 kr</b>.</li>
+    <li><b>2027.</b> 700 000 × 3,88 % = 27 160 kr; skatt <b>8 148 kr</b>.</li>
+    <li><b>Effektiv skatt på hela kapitalet 2027.</b> 8 148 ÷ 1 000 000 = <b>0,81 %</b>.</li>
+  </ol>
+  <p>Lägg märke till att den effektiva skatten på hela kapitalet är lägre än 1,164 procent, eftersom grundnivån tar bort skatt på de första 300 000 kronorna. Ju större kapital, desto närmare 1,164 procent kommer man — och först vid mycket stora belopp är grundnivån försumbar.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Portfölj 4 — 3 000 000 kr</h2>
+  <ol class="g-step">
+    <li><b>Underlag över grundnivån.</b> <b>2 700 000 kr</b>.</li>
+    <li><b>2027.</b> 2 700 000 × 3,88 % = 104 760 kr; skatt <b>31 428 kr</b>.</li>
+    <li><b>Per månad.</b> 2 619 kr, oavsett om portföljen steg eller föll under året.</li>
+  </ol>
+  <p>Här blir ISK:s konstruktion tydlig: skatten är densamma i ett år då portföljen faller 20 procent. På ett aktie- och fondkonto hade ett förlustår kostat noll i skatt, och förlusten hade kunnat kvittas. Det är priset för att slippa deklarera varje affär och för att slippa skatta bort vinsten vid försäljning.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Insättningen: 100 000 kr i januari eller december</h2>
+  <p>Anta ett underlag på 500 000 kronor och att du sätter in ytterligare 100 000 kronor under året.</p>
+  <ol class="g-step">
+    <li><b>Insättning i Q1.</b> Beloppet räknas in fullt i underlaget — 100 000 kronor mer.</li>
+    <li><b>Insättning i Q2.</b> Räknas till tre fjärdedelar: 75 000 kronor.</li>
+    <li><b>Insättning i Q3.</b> Hälften: 50 000 kronor.</li>
+    <li><b>Insättning i Q4.</b> En fjärdedel: 25 000 kronor.</li>
+    <li><b>Skillnad Q1 mot Q4.</b> 75 000 kronor mer i underlag, vilket vid 1,164 procent blir <b>873 kronor mer i skatt</b>.</li>
+  </ol>
+  <p>Det betyder inte att man ska vänta med att investera. 873 kronor i skatt ska vägas mot vad pengarna kan avkasta under de månader de annars stått utanför marknaden — och mot att underlaget i praktiken också påverkas av hur värdet utvecklas. Poängen är att känna till mekaniken när man planerar en större insättning i slutet av året.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Jämförelsen med aktie- och fondkonto</h2>
+  <p>På ISK kostar 1 000 000 kronor i underlag 8 148 kronor i skatt 2027, oavsett avkastning. På ett aktie- och fondkonto kostar samma portfölj 30 procent av vinsten vid försäljning. Brytpunkten är där 30 procent av vinsten motsvarar 1,164 procent av kapitalet — en årlig värdestegring på cirka 3,9 procent.</p>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Avkastning på 1 000 000 kr</th><th class="r">Skatt ISK 2027</th><th class="r">Skatt AF (30 % vid försäljning)</th><th>Billigast</th></tr></thead>
+    <tbody>
+      <tr><td>+10 % (100 000 kr)</td><td class="r">8 148 kr</td><td class="r">30 000 kr</td><td>ISK</td></tr>
+      <tr><td>+4 % (40 000 kr)</td><td class="r">8 148 kr</td><td class="r">12 000 kr</td><td>ISK</td></tr>
+      <tr><td>+2 % (20 000 kr)</td><td class="r">8 148 kr</td><td class="r">6 000 kr</td><td>AF</td></tr>
+      <tr><td>−10 % (−100 000 kr)</td><td class="r">8 148 kr</td><td class="r">0 kr (förlust kvittas)</td><td>AF</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Förenklad jämförelse: ingen hänsyn till uppskov, utdelningar eller att AF-skatten bara betalas när man säljer. Grundnivån är inte medräknad i tabellen, som avser hela kapitalet över gränsen.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Vad exemplen säger sammanlagt</h2>
+  <p>Grundnivån gör ISK-skatt till ett problem för dem med stora belopp, inte för dem med ett normalt sparande. Vid 500 000 kronor handlar 2027 om 2 328 kronor — ungefär vad en fond med 0,23 procents årlig avgift kostar på en miljon kronor. Vid 3 miljoner handlar det om 31 428 kronor, och då är valet mellan ISK och aktie- och fondkonto en riktig fråga.</p>
+  <p>Räkna ditt eget underlag i <a href="./">kalkylatorn</a>, och läs i <a href="./isk-2027-guide.html">guiden</a> hur underlaget byggs och vad som gäller för kapitalförsäkring.</p>
+</section>
+</div>
+
+<!-- Stage2 merge: se-calc/isk-2027-fragor.html -->
+<section class="g-sec g-prose g-faq" id="faq">
+  <h2>Vanliga frågor</h2>
+
+  <details open><summary>Räknas kapitalförsäkring och PEPP in i grundnivån på 300 000 kr?</summary>
+    <p>Ja. Grundnivån gäller det sammanlagda sparandet på investeringssparkonto, kapitalförsäkring och PEPP-produkt, per person. Avdraget görs i första hand mot ISK och därefter mot kapitalförsäkring. Har du 200 000 kronor på ISK och 200 000 i en kapitalförsäkring är det 100 000 kronor över gränsen som beskattas.</p>
+  </details>
+
+  <details><summary>Kan jag kvitta schablonintäkten mot ränteutgifter?</summary>
+    <p>Ja. Schablonintäkten tas upp som en intäkt i inkomstslaget kapital, precis som en ränteinkomst, och kan kvittas mot avdragsgilla ränteutgifter i samma deklaration. Räcker det inte kan du kvitta mot 70 procent av en kapitalförlust på aktier eller andra värdepapper. Kvittningen sker automatiskt i deklarationen.</p>
+  </details>
+
+  <details><summary>Vad händer om jag flyttar värdepapper mellan två egna ISK?</summary>
+    <p>En överföring från ett annat eget investeringssparkonto räknas inte som insättning och påverkar därför inte kapitalunderlaget. Flyttar du däremot in värdepapper från en depå eller från någon annans ISK räknas värdet som insättning. Det är en skillnad som är värd att känna till vid en bankswitch.</p>
+  </details>
+
+  <details><summary>Beskattas kontanter på ISK separat?</summary>
+    <p>Ränta på kontanta medel beskattas om räntesatsen någon gång under året överstiger det högsta av statslåneräntan plus en procentenhet eller 1,25 procent — för 2027 alltså 3,88 procent. Under den nivån beskattas kontanträntan inte utöver schablonskatten. Själva kontantbehållningen ingår ändå i kapitalunderlaget som en tillgång.</p>
+  </details>
+
+  <details><summary>Måste jag deklarera vinster och förluster på ISK?</summary>
+    <p>Nej. Du deklarerar inte enskilda affärer, och du kan inte dra av förluster, courtage eller fondavgifter. Banken lämnar kontrolluppgift med schablonintäkten, som är förifylld i deklarationen. Det är den stora skillnaden mot ett aktie- och fondkonto, där varje försäljning ska redovisas.</p>
+  </details>
+
+  <details><summary>Varför blir skatten högre 2027 än 2026?</summary>
+    <p>Därför att statslåneräntan den 30 november steg från 2,55 procent (2025) till 2,88 procent (2026). Schablonintäkten är räntan plus en procentenhet, så den går från 3,55 till 3,88 procent, och skatten från 1,065 till 1,164 procent av underlaget över grundnivån. Räntan fastställs en gång om året och gäller hela inkomståret.</p>
+  </details>
+
+  <details><summary>Gäller grundnivån även om jag inte behöver deklarera?</summary>
+    <p>Ja. Avdraget finns med automatiskt och syns på beskedet om slutlig skatt även om du inte lämnar deklaration, till exempel om du bara har ränteinkomster som Skatteverket fått kontrolluppgift på. Du behöver inte begära avdraget.</p>
+  </details>
+
+  <details><summary>Är ISK alltid bättre än aktie- och fondkonto?</summary>
+    <p>Nej. ISK är billigare när avkastningen är hög och dyrare när den är låg eller negativ, eftersom skatten tas ut varje år oavsett utfall. Brytpunkten vid 2027 års nivå ligger på en årlig värdestegring runt 3,9 procent före skatt. Under den nivån kan ett aktie- och fondkonto vara billigare, förutsatt att du inte realiserar vinsten — men då tillkommer deklarationsarbete och uppskovseffekt.</p>
+  </details>
+</section>
+<section class="g-sec g-prose">
+  <h2>Räkna vidare</h2>
+  <p>Kalkylatorn på <a href="./">startsidan</a> räknar schablonintäkt och skatt för båda åren och jämför med aktie- och fondkonto. <a href="#examples">Räkneexemplen</a> visar fyra portföljer och insättningstidens effekt, och <a href="./isk-2027-guide.html">guiden</a> har reglerna och källorna.</p>
 </section>
 
 <section class="g-sec g-prose" id="kallor">
